@@ -1,0 +1,31 @@
+{
+  "title": "NYC Taxi MLOps Dashboard",
+  "description": "Monitoring dashboard for trip duration prediction model",
+  "panels": [
+    {
+      "title": "RMSE per evaluation round",
+      "type": "graph",
+      "datasource": "Prometheus",
+      "targets": []
+    },
+    {
+      "title": "MAE per evaluation round",
+      "type": "graph",
+      "datasource": "Prometheus",
+      "targets": []
+    },
+    {
+      "title": "Prediction latency (ms)",
+      "type": "graph",
+      "datasource": "Prometheus",
+      "targets": []
+    },
+    {
+      "title": "Requests per minute",
+      "type": "stat",
+      "datasource": "Prometheus",
+      "targets": []
+    }
+  ],
+  "TODO": "populate panel queries once Prometheus metrics are instrumented in the FastAPI app"
+}

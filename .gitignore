@@ -1,0 +1,47 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb
+
+# Data (too large for git)
+data/raw/
+data/processed/
+*.parquet
+*.csv
+
+# Models (tracked via MLflow instead)
+models/
+*.pkl
+*.joblib
+
+# MLflow
+mlruns/
+
+# Docker
+.dockerignore
+
+# Environment variables
+*.env
+!mlflow/mlflow.env
+
+# macOS
+.DS_Store
+
+# IDE
+.vscode/
+.idea/
